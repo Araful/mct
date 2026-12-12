@@ -72,7 +72,7 @@ er.dataset.i=good?'':'e_'+id;er.textContent=good?'':t('e_'+id);i.setAttribute('a
 const s=document.getElementById('st');s.dataset.i=ok?'ok':'';s.textContent=ok?t('ok'):''}}
 
 function hero(){const c=document.getElementById('cv');if(!c)return;const x=c.getContext('2d'),R=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let w,h,mx=-999,my=-999,P=[],cols=['#2F3BFF','#FFC700','#FF3D81','#00B386'];
+let w,h,mx=-999,my=-999,P=[],cols=['#2F3BFF','#5CC8FF','#FF3D81','#00B386'];
 function size(){const r=c.getBoundingClientRect(),d=devicePixelRatio||1;w=r.width;h=r.height;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);
 P=Array.from({length:Math.round(w/55)+8},(_,i)=>({x:Math.random()*w,y:Math.random()*h,s:18+Math.random()*46,t:i%3,c:cols[i%4],a:Math.random()*6,v:.15+Math.random()*.35,r:(Math.random()-.5)*.01}))}
 function draw(){x.clearRect(0,0,w,h);P.forEach(p=>{const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<160){p.x+=dx/d*2.2;p.y+=dy/d*2.2}
